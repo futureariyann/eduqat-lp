@@ -1,0 +1,12 @@
+{
+  "buildCommand": "bun run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/", "destination": "/solutions" },
+    { "source": "/solutions", "destination": "/index.html" },
+    { "source": "/solutions/employee-training", "destination": "/employee-training.html" },
+    { "source": "/solutions/outsource-training", "destination": "/outsource-training.html" },
+    { "source": "/solutions/customer-training", "destination": "/customer-training.html" },
+    { "source": "/solutions/enterprise-training", "destination": "/enterprise-training.html" }
+  ]
+}

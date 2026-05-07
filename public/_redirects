@@ -1,0 +1,8 @@
+# Cloudflare Pages redirect rules
+/ /solutions 301
+/solutions /index.html 200
+/solutions/ /index.html 200
+/solutions/employee-training /employee-training.html 200
+/solutions/outsource-training /outsource-training.html 200
+/solutions/customer-training /customer-training.html 200
+/solutions/enterprise-training /enterprise-training.html 200
